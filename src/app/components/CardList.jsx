@@ -58,8 +58,8 @@ const FetchProduct = async ({ category }) => {
             //   handleFavorite(id);
             // }}
           >
-            {/* <FaRegStar className="text-white transition-all duration-300 ease-in-out group-hover:scale-105" /> */}
-            <FavoritElement id={product.id} />
+            
+            <FavoritElememt id={product.id} />
           </div>
         </div>
         <div className="cols-span-2 col-start-2 mt-4 grid w-full grid-cols-[minmax(0,90px)_minmax(0,55px)] overflow-hidden pb-4">

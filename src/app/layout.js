@@ -21,7 +21,12 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={manrope.className}>
-      <body className="bg-gray-600">{children}</body>
+      <body
+        suppressHydrationWarning
+        className="bg-gray-600"
+      >
+        {children}
+      </body>
     </html>
   );
 }
