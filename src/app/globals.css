@@ -12,14 +12,14 @@
 }
 
 @theme {
-  --font-sans: var(--font-sans);
-  --color-primary: #F2968F;
-  --color-secondary: var(--secondary-col);
-  --color-transit: var(--transition-col);
-  --color-salmon: #eda8b3;
-  --color-blue: #acd7ff;
-  --color-green: #c5e59c;
-  --color-yellow: #f1e689;
+    --font-sans: var(--font-sans);
+    --color-primary: #F2968F;
+    --color-secondary: var(--secondary-col);
+    --color-transit: var(--transition-col);
+    --color-salmon: #eda8b3;
+    --color-blue: #acd7ff;
+    --color-green: #c5e59c;
+    --color-yellow: #f1e689;
 }
 
 h1 {

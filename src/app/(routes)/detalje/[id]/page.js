@@ -7,6 +7,7 @@ import { LuMessageCircle } from 'react-icons/lu';
 import { IoIosArrowBack } from 'react-icons/io';
 import { FiBell } from 'react-icons/fi';
 import { Suspense } from 'react';
+import FavoritElement from '@/components/FavoritElement';
 
 export default async function detalje({ params }) {
   const { id } = await params;
@@ -60,7 +61,9 @@ export default async function detalje({ params }) {
                 </div>
               </Link>
               <div className="group m-3 h-fit w-fit justify-self-end rounded-full bg-white/20 p-2 backdrop-blur-lg">
-                <FaRegStar
+              
+                <FavoritElement
+                  id={product.id}
                   size={25}
                   full
                   className="text-white transition-all duration-300 ease-in-out group-hover:scale-105"
